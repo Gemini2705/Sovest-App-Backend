@@ -17,7 +17,7 @@ from supabase import create_client, Client
 # -----------------------
 base_path = Path(__file__).resolve().parent
 env_path = base_path / "ai_config.env"
-load_dotenv(dotenv_path=env_path)
+load_dotenv(dotenv_path=env_path, override=False)
 
 app = FastAPI(title="Sovest Backend")
 
